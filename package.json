@@ -8,10 +8,12 @@
     "bake": "bun compiler/bake.ts",
     "preview": "bun tools/preview.ts",
     "firmware": "bun tools/firmware.ts",
+    "pocket": "tools/pocket",
     "typecheck": "tsc --noEmit",
     "test": "bun test tests"
   },
   "dependencies": {
+    "@pocketjs/targets": "github:pocket-nexus/pocket-targets#d4b450bb84b78fce47e13be216b16b30a028cc4f",
     "three": "0.185.1"
   },
   "devDependencies": {
