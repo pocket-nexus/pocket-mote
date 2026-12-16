@@ -1,6 +1,6 @@
 #include "mote_plugin.h"
 #include "bf0_hal.h"
-#include "pocket/mote_quickjs.h"
+#include "mote_quickjs.h"
 #include <rtthread.h>
 
 static pocket_mote *g_mote;

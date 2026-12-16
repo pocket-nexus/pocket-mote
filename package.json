@@ -3,7 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": "./compiler/scene.ts",
+  "exports": {
+    ".": "./compiler/scene.ts",
+    "./pocketjs": "./pocketjs/index.ts",
+    "./pocketjs/baker": "./pocketjs/baker.ts"
+  },
   "scripts": {
     "bake": "bun compiler/bake.ts",
     "preview": "bun tools/preview.ts",
@@ -13,7 +17,7 @@
     "test": "bun test tests"
   },
   "dependencies": {
-    "@pocketjs/targets": "github:pocket-nexus/pocket-targets#d4b450bb84b78fce47e13be216b16b30a028cc4f",
+    "@pocketjs/targets": "github:pocket-nexus/pocket-targets#38a5622e3818e2413fb9d9ab05ccc0f8175ac5a5",
     "three": "0.185.1"
   },
   "devDependencies": {

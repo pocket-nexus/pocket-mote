@@ -2,7 +2,7 @@
 #include "esp_cpu.h"
 #include "esp_log.h"
 #include "esp_timer.h"
-#include "pocket/mote_quickjs.h"
+#include "mote_quickjs.h"
 
 static const char *TAG = "mote_plugin";
 static pocket_mote *g_mote;

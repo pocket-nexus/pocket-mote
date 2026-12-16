@@ -1,11 +1,5 @@
-set(mote "$ENV{POCKET_MOTE_ROOT}/runtime")
-if(DEFINED POCKETJS_ROOT)
-    set(adapter "${POCKETJS_ROOT}/platforms/mote")
-elseif(DEFINED ENV{POCKETJS_ROOT})
-    set(adapter "$ENV{POCKETJS_ROOT}/platforms/mote")
-else()
-    message(FATAL_ERROR "mote_plugin requires POCKETJS_ROOT")
-endif()
+get_filename_component(mote "${CMAKE_CURRENT_LIST_DIR}/../../../../../runtime" ABSOLUTE)
+set(adapter "${mote}/pocketjs")
 
 idf_component_register(
     SRCS "src/mote_plugin.c"
@@ -15,7 +9,7 @@ idf_component_register(
          "${mote}/raster.c"
          "${mote}/asset.c"
     INCLUDE_DIRS "include"
-    PRIV_INCLUDE_DIRS "${mote}" "${adapter}/include"
+    PRIV_INCLUDE_DIRS "${mote}" "${adapter}"
     REQUIRES pocket_runtime
     PRIV_REQUIRES pocket_guest_quickjs esp_timer
 )
